@@ -22,16 +22,19 @@ I’m Ivankaizer Zaldivar, a 2nd year Computer Science student striving to learn
 <a href="https://github.com/Uitary/REPO-1"><img src="assets/project1.png" width="270" alt="Project 1 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-1">Project 1 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Uitary/REPO-2"><img src="assets/project2.png" width="270" alt="Project 2 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-2">Project 2 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Uitary/REPO-3"><img src="assets/project3.png" width="270" alt="Project 3 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-3">Project 3 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 </tr>
 <tr>
@@ -39,16 +42,19 @@ I’m Ivankaizer Zaldivar, a 2nd year Computer Science student striving to learn
 <a href="https://github.com/Uitary/REPO-4"><img src="assets/project4.png" width="270" alt="Project 4 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-4">Project 4 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Uitary/REPO-5"><img src="assets/project5.png" width="270" alt="Project 5 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-5">Project 5 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Uitary/REPO-6"><img src="assets/project6.png" width="270" alt="Project 6 picture"/></a>
 <h3><a href="https://github.com/Uitary/REPO-6">Project 6 Title</a></h3>
 <p>Short description of this project.</p>
+<img src="assets/spacer.png" width="600" height="1" alt=""/>
 </td>
 </tr>
 </table>
