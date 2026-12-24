@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c853&height=220&section=header&text=Ivankaizer%20Zaldivar&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Uitary&descSize=22&descAlignY=60" width="100%" alt="Ivankaizer Zaldivar, Uitary"/>
+# Ivankaizer Zaldivar
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Computer+Science;Electronics;Programmer;Game+Developer" alt="Computer Science, Electronics, Programmer, Game Developer"/>
+### Uitary
+
+**Computer Science | Electronics | Programmer | Game Developer**
 
 </div>
 
@@ -14,13 +16,12 @@ I’m Ivankaizer Zaldivar, a 2nd year Computer Science student striving to learn
 
 <div align="center">
 
-<a href="https://github.com/Uitary/REPO-1"><img src="https://img.shields.io/badge/Project_1-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 1"/></a>
-<a href="https://github.com/Uitary/REPO-2"><img src="https://img.shields.io/badge/Project_2-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 2"/></a>
-<a href="https://github.com/Uitary/REPO-3"><img src="https://img.shields.io/badge/Project_3-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 3"/></a>
-<br/>
-<a href="https://github.com/Uitary/REPO-4"><img src="https://img.shields.io/badge/Project_4-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 4"/></a>
-<a href="https://github.com/Uitary/REPO-5"><img src="https://img.shields.io/badge/Project_5-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 5"/></a>
-<a href="https://github.com/Uitary/REPO-6"><img src="https://img.shields.io/badge/Project_6-203a43?style=for-the-badge&logo=github&logoColor=00c853" alt="Project 6"/></a>
+<a href="https://github.com/Uitary/REPO-1"><img src="assets/project1.svg" width="49%" alt="Project 1"/></a>
+<a href="https://github.com/Uitary/REPO-2"><img src="assets/project2.svg" width="49%" alt="Project 2"/></a>
+<a href="https://github.com/Uitary/REPO-3"><img src="assets/project3.svg" width="49%" alt="Project 3"/></a>
+<a href="https://github.com/Uitary/REPO-4"><img src="assets/project4.svg" width="49%" alt="Project 4"/></a>
+<a href="https://github.com/Uitary/REPO-5"><img src="assets/project5.svg" width="49%" alt="Project 5"/></a>
+<a href="https://github.com/Uitary/REPO-6"><img src="assets/project6.svg" width="49%" alt="Project 6"/></a>
 
 </div>
 
@@ -57,12 +58,14 @@ Arduino Uno and Arduino IDE
 
 <div align="center">
 
-<a href="#"><img src="https://img.shields.io/badge/Facebook-203a43?style=for-the-badge&logo=facebook&logoColor=00c853" alt="Facebook"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Instagram-203a43?style=for-the-badge&logo=instagram&logoColor=00c853" alt="Instagram"/></a>
-<a href="#"><img src="https://img.shields.io/badge/TikTok-203a43?style=for-the-badge&logo=tiktok&logoColor=00c853" alt="TikTok"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge&logo=googlechrome&logoColor=00c853" alt="Portfolio"/></a>
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-203a43?style=for-the-badge" alt="LinkedIn"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+<a href="#"><img src="https://img.icons8.com/fluency/48/facebook-new.png" width="48" alt="Facebook"/></a>
+&nbsp;&nbsp;
+<a href="#"><img src="https://img.icons8.com/fluency/48/instagram-new.png" width="48" alt="Instagram"/></a>
+&nbsp;&nbsp;
+<a href="#"><img src="https://img.icons8.com/fluency/48/tiktok.png" width="48" alt="TikTok"/></a>
+&nbsp;&nbsp;
+<a href="#"><img src="https://img.icons8.com/fluency/48/domain.png" width="48" alt="Portfolio"/></a>
+&nbsp;&nbsp;
+<a href="#"><img src="https://img.icons8.com/fluency/48/linkedin.png" width="48" alt="LinkedIn"/></a>
 
 </div>
