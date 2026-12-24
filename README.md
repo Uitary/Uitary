@@ -1,73 +1,70 @@
-<div align="center">
-
-<img src="assets/header.png" width="100%" alt="Header background"/>
-
-# Ivankaizer Zaldivar
-
-### Uitary
-
-**Computer Science | Electronics | Programmer | Game Developer**
-
-</div>
-
-## 👨‍💻 Introduction
-
-I’m Ivankaizer Zaldivar, a 2nd year Computer Science student striving to learn and build systems. I enjoy working where software meets hardware, from writing programs and web pages to wiring up Arduino circuits and making games. I learn best by building, breaking and debugging, and every project is a chance to sharpen my problem-solving skills.
-
-## 🚀 Projects
+<h1 align="center">Hey, I'm Ivankaizer 👋</h1>
 
 <p align="center">
-<a href="https://github.com/Uitary/REPO-1"><img src="assets/card1.svg" width="32%" alt="Project 1"/></a>
-<a href="https://github.com/Uitary/REPO-2"><img src="assets/card2.svg" width="32%" alt="Project 2"/></a>
-<a href="https://github.com/Uitary/REPO-3"><img src="assets/card3.svg" width="32%" alt="Project 3"/></a>
+  Computer Science Student · 2nd Year · Building things and breaking them to learn
 </p>
+
+---
+
+### About Me
+
+I'm a CS student on a mission to understand how software works from the ground up — from low-level C/C++ all the way to interactive web pages and games. I enjoy experimenting with different languages and paradigms, and I learn best by building.
+
+- 🎓 2nd Year Computer Science Student
+- 🌱 Currently deepening my skills in **C/C++**, **Java**, and **Web Development**
+- 🎮 Exploring **Game Development** on the side
+- 💡 Always curious, always learning
+
+---
+
+### Languages & Technologies
+
+**Systems & General Purpose**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" alt="C" title="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
+</p>
+
+**Web Development**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
+</p>
+
+**Game Development**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="40" height="40" alt="Unity" title="Unity" />
+</p>
+
+---
+
+### What I'm Working On
+
+- Getting comfortable with data structures and algorithms
+- Building small web projects to sharpen my frontend skills
+- Experimenting with game mechanics and simple game projects
+
+---
+
+### GitHub Stats
+
 <p align="center">
-<a href="https://github.com/Uitary/REPO-4"><img src="assets/card4.svg" width="32%" alt="Project 4"/></a>
-<a href="https://github.com/Uitary/REPO-5"><img src="assets/card5.svg" width="32%" alt="Project 5"/></a>
-<a href="https://github.com/Uitary/REPO-6"><img src="assets/card6.svg" width="32%" alt="Project 6"/></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=ivankaizer&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
 </p>
 
-## 🛠️ Tools and Programming Languages
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivankaizer&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+</p>
 
-### Languages
+---
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python" alt="C, C++, C#, Java, Python"/>
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript"/>
-
-### Embedded Programming
-
-<img src="https://skillicons.dev/icons?i=arduino" alt="Arduino"/>
-
-Arduino Uno and Arduino IDE
-
-## 📊 Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Uitary&theme=github_dark" alt="Profile details"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Uitary&theme=github_dark" alt="GitHub stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Uitary&theme=github_dark" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Uitary&theme=dark&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
-## 🔗 Links
-
-<div align="center">
-
-<a href="https://facebook.com/your-username"><img src="https://img.icons8.com/fluency/48/facebook-new.png" width="48" alt="Facebook"/></a>
-&nbsp;&nbsp;
-<a href="https://instagram.com/your-username"><img src="https://img.icons8.com/fluency/48/instagram-new.png" width="48" alt="Instagram"/></a>
-&nbsp;&nbsp;
-<a href="https://tiktok.com/@your-username"><img src="https://img.icons8.com/fluency/48/tiktok.png" width="48" alt="TikTok"/></a>
-&nbsp;&nbsp;
-<a href="https://your-portfolio.com"><img src="https://img.icons8.com/fluency/48/domain.png" width="48" alt="Portfolio"/></a>
-&nbsp;&nbsp;
-<a href="https://linkedin.com/in/your-username"><img src="https://img.icons8.com/fluency/48/linkedin.png" width="48" alt="LinkedIn"/></a>
-
-</div>
+<p align="center">
+  <i>Open to learning, collaborating, and connecting with fellow devs.</i>
+</p>
