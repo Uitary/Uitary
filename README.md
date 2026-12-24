@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header.png" width="100%" alt="Header background"/>
+
 # Ivankaizer Zaldivar
 
 ### Uitary
@@ -58,14 +60,14 @@ Arduino Uno and Arduino IDE
 
 <div align="center">
 
-<a href="#"><img src="https://img.icons8.com/fluency/48/facebook-new.png" width="48" alt="Facebook"/></a>
+<a href="https://facebook.com/your-username"><img src="https://img.icons8.com/fluency/48/facebook-new.png" width="48" alt="Facebook"/></a>
 &nbsp;&nbsp;
-<a href="#"><img src="https://img.icons8.com/fluency/48/instagram-new.png" width="48" alt="Instagram"/></a>
+<a href="https://instagram.com/your-username"><img src="https://img.icons8.com/fluency/48/instagram-new.png" width="48" alt="Instagram"/></a>
 &nbsp;&nbsp;
-<a href="#"><img src="https://img.icons8.com/fluency/48/tiktok.png" width="48" alt="TikTok"/></a>
+<a href="https://tiktok.com/@your-username"><img src="https://img.icons8.com/fluency/48/tiktok.png" width="48" alt="TikTok"/></a>
 &nbsp;&nbsp;
-<a href="#"><img src="https://img.icons8.com/fluency/48/domain.png" width="48" alt="Portfolio"/></a>
+<a href="https://your-portfolio.com"><img src="https://img.icons8.com/fluency/48/domain.png" width="48" alt="Portfolio"/></a>
 &nbsp;&nbsp;
-<a href="#"><img src="https://img.icons8.com/fluency/48/linkedin.png" width="48" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/your-username"><img src="https://img.icons8.com/fluency/48/linkedin.png" width="48" alt="LinkedIn"/></a>
 
 </div>
