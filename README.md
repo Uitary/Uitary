@@ -1,5 +1,9 @@
 <div align="center">
 
+# Your Name
+
+### @Uitary
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c853&height=200&section=header&text=Uitary&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Uitary header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Computer+Science+%7C+Electronics;Embedded+Systems+Programming;Turning+code+into+blinking+LEDs;while(1)+%7B+learn()%3B+build()%3B+%7D" alt="Typing animation"/>
@@ -79,7 +83,7 @@ int main(void) {
 
 ---
 
-### 📊 Telemetry
+### Telemetry
 
 <div align="center">
 
