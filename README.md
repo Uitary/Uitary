@@ -8,10 +8,6 @@
 
 </div>
 
----
-
-### `whoami`
-
 ```c
 #include <uitary.h>
 
