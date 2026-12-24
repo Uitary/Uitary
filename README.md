@@ -1,113 +1,52 @@
-<div align="center">
+## Profile
 
-# Ivankaizer Zaldivar
-**Computer Science Student & Developer** · 2nd Year · GitHub: [@Uitary](https://github.com/Uitary)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=uitary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242103204%3Fu%3D1a417cd7bcf8223dd6a7acf8914f2f76ad94b2ad%26v%3D4" alt="uitary hero visual" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Ivankaizer+%F0%9F%91%8B;CS+Student+%7C+Builder+%7C+Learner" alt="Typing SVG" />
+**Ivankaizer Zaldivar** · Frontend or full-stack engineer
 
-<em>Building things and breaking them to learn</em>
+## About
 
-<img src="https://komarev.com/ghpvc/?username=Uitary" alt="Profile Views" />
+Computer Science Student &amp; Developer | C/C++ • Java • JavaScript • Web Development • Game Development
 
-</div>
+- 📍 Based in **Philippines**
+- 🌐 [Website](ivankaizerzaldivar.vercel.app)
+- 👥 **13** followers · **13** following
 
----
+## Stack
 
-## 👨‍💻 About Me
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `Assembly` ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 
-I'm a CS student on a mission to understand how software works from the ground up — from low-level C/C++ all the way to interactive web pages and games. I enjoy experimenting with different languages and paradigms, and I learn best by building.
-
-- 🎓 2nd Year Computer Science Student
-- 🌱 Currently deepening my skills in **C/C++**, **Java**, and **Web Development**
-- 🎮 Exploring **Game Development** on the side
-- 💡 Always curious, always learning
-- 🤝 Open to collaborating on interesting projects
-
----
-
-## 🛠️ Languages & Technologies
+## Signals
 
 <table>
-<tr>
-<td valign="top" width="33%">
-
-**Systems & General Purpose**
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
-
-</td>
-<td valign="top" width="33%">
-
-**Web Development**
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-</td>
-<td valign="top" width="33%">
-
-**Game Development**
-<p>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-</p>
-
-</td>
-</tr>
+<tr><td align="center"><b>19</b><br/><sub>repos</sub></td><td align="center"><b>14</b><br/><sub>stars</sub></td><td align="center"><b>139</b><br/><sub>contributions</sub></td></tr>
 </table>
 
----
+## Projects
 
-## 🚀 What I'm Working On
+<details>
+<summary><b>Hospital-Management-System-in-C</b> · C</summary>
 
-- 📚 Getting comfortable with **data structures and algorithms**
-- 🖥️ Building small web projects to sharpen my **frontend skills**
-- 🕹️ Experimenting with **game mechanics** and simple game projects
+This repository is a group case study that I have work on with fellow computer science classmate, it includes the source code of the Hospital Management System in C. <br/>
+⭐ 1 · 🍴 1
 
----
+[View repository](https://github.com/Uitary/Hospital-Management-System-in-C)
+</details>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Uitary&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Uitary&theme=github-dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🌐 Connect With Me
+## Highlights
 
 <p align="center">
-  <a href="https://ivankaizerzaldivar.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ivankaizer-zaldivar/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/ivankaizer.zaldivar.7">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/zzxiz.er/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@ywerx.en">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
+  <img src="https://www.gitskins.com/api/section/stats?username=uitary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242103204%3Fu%3D1a417cd7bcf8223dd6a7acf8914f2f76ad94b2ad%26v%3D4" alt="uitary highlights visual" />
 </p>
 
+<p><b>Ivankaizer Zaldivar</b> is shipping 19 public projects with 14 stars of proof.</p>
+
+## Activity
+
 <p align="center">
-  <i>Open to learning, collaborating, and connecting with fellow devs.</i>
+  <img src="https://www.gitskins.com/api/section/heatmap?username=uitary&theme=github-dark" alt="uitary contribution activity" />
 </p>
+
+<p align="center"><sub>Ivankaizer Zaldivar · <a href="https://www.gitskins.com/readme-generator?template=community-minimal-8niv">minimal</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
