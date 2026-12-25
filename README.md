@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://github.com/Uitary">
-    <img src="name.svg" alt="Ivankaizer Zaldivar - 2nd Year" width="700" />
+    <img src="name.svg" alt="Ivankaizer Zaldivar - 2nd Year CS Student" width="700" />
   </a>
 </p>
 
