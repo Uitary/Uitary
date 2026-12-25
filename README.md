@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ivankaizer Zaldivar
+### Ivankaizer Zaldivar
 
 2nd Year CS Student · GitHub: [@Uitary](https://github.com/Uitary)
 
