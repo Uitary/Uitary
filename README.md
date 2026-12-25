@@ -1,11 +1,9 @@
 <div align="center">
 
-<p>
-  <img src="name.svg" alt="Ivankaizer Zaldivar" width="700" />
-</p>
-
-<p>
-  <sub>2nd Year · GitHub: <a href="https://github.com/Uitary">@Uitary</a></sub>
+<p align="center">
+  <a href="https://github.com/Uitary">
+    <img src="name.svg" alt="Ivankaizer Zaldivar - 2nd Year" width="700" />
+  </a>
 </p>
 
 ---
