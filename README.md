@@ -1,7 +1,9 @@
 <div align="center">
 
-<h1>Ivankaizer Zaldivar</h1>
-<p>2nd Year CS Student · GitHub: <a href="https://github.com/Uitary">@Uitary</p>
+<h1 align="center">
+  Ivankaizer Zaldivar<br>
+  <sub style="font-size: 1px;">2nd Year CS Student · GitHub: <a href="https://github.com/Uitary">@Uitary</a></sub>
+</h1>
 
 **Computer Science Student | Electronics | Programmer** 
 
