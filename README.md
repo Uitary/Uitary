@@ -1,6 +1,8 @@
 <div align="center">
 
-<p align="center"><b><big><big><big>Ivankaizer Zaldivar</big></big></big></b></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=70&lines=Ivankaizer+Zaldivar" alt="Ivankaizer Zaldivar" />
+</p>
 
 <p align="center">2nd Year CS Student · GitHub: <a href="https://github.com/Uitary">@Uitary</a></p>
 
