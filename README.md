@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center">
+<p>
   <a href="https://github.com/Uitary">
     <img src="name.svg" alt="Ivankaizer Zaldivar - 2nd Year" width="700" />
   </a>
