@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="130" viewBox="0 0 800 130">
   <style>
-    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 60px; fill: #1f2328; }
-    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .name { font-weight: 700; font-size: 60px; fill: #1f2328; }
+    .sub { font-weight: 400; font-size: 28px; fill: #59636e; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0f6fc; }
+      .sub { fill: #9198a1; }
+    }
   </style>
-  <text x="50%" y="68" text-anchor="middle">Ivankaizer Zaldivar</text>
+  <text class="name" x="50%" y="62">Ivankaizer Zaldivar</text>
+  <text class="sub" x="50%" y="108">2nd Year · GitHub: @Uitary</text>
 </svg>
