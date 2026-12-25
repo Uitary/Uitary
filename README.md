@@ -2,8 +2,6 @@
 
 <h1>Ivankaizer Zaldivar</h1>
 <p>2nd Year CS Student · GitHub: <a href="https://github.com/Uitary">@Uitary</p>
-  
----
 
 **Computer Science Student | Electronics | Programmer** 
 
