@@ -1,9 +1,12 @@
 <div align="center">
 
-<h1>
-  Ivankaizer Zaldivar<br>
-  <sub><sub><sub>2nd Year · GitHub: <a href="https://github.com/Uitary">@Uitary</a></sub></sub></sub>
-</h1>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90">
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 60px; fill: #1f2328; }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+  </style>
+  <text x="50%" y="68" text-anchor="middle">Ivankaizer Zaldivar</text>
+</svg>
 
 **Computer Science Student | Electronics | Programmer** 
 
