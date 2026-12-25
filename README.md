@@ -1,8 +1,8 @@
 <div align="center">
 
-### Ivankaizer Zaldivar
+<p align="center"><b><big><big><big>Ivankaizer Zaldivar</big></big></big></b></p>
 
-2nd Year CS Student · GitHub: [@Uitary](https://github.com/Uitary)
+<p align="center">2nd Year CS Student · GitHub: <a href="https://github.com/Uitary">@Uitary</a></p>
 
 ---
 
