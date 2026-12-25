@@ -1,7 +1,7 @@
 <div align="center">
 
 # Ivankaizer Zaldivar
-**Computer Science Student & Developer** · 2nd Year · GitHub: [@Uitary](https://github.com/Uitary)
+**Computer Science Student | Electronics | Programmer** · 2nd Year · GitHub: [@Uitary](https://github.com/Uitary)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hey%2C+I'm+Ivankaizer+%F0%9F%91%8B;CS+Student+%7C+Builder+%7C+Learner" alt="Typing SVG" />
 
@@ -13,19 +13,20 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a CS student on a mission to understand how software works from the ground up — from low-level C/C++ all the way to interactive web pages and games. I enjoy experimenting with different languages and paradigms, and I learn best by building.
+I'm a CS student on a mission to understand how software and hardware works from the ground up — from low-level C/C++ all the way to interactive web pages and games. I enjoy experimenting with different languages and paradigms, and I learn best by building.
 
-- 🎓 2nd Year Computer Science Student
-- 🌱 Currently deepening my skills in **C/C++**, **Java**, and **Web Development**
-- 🎮 Exploring **Game Development** on the side
-- 💡 Always curious, always learning
-- 🤝 Open to collaborating on interesting projects
+- 2nd Year Computer Science Student
+- Currently deepening my skills in **C/C++**, **Java**, and **Web Development**
+- Exploring **Game Development** on the side
+- Understanding embedded programming and hardware
+- Always curious, always learning
+- Open to collaborating on interesting projects
 
 ---
 
-## 🛠️ Languages & Technologies
+## Languages & Technologies
 
 <table>
 <tr>
@@ -59,6 +60,11 @@ I'm a CS student on a mission to understand how software works from the ground u
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
 </p>
 
+**Embedded Programming**
+<p>
+<img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino" />
+</p>
+
 </td>
 </tr>
 </table>
@@ -73,7 +79,7 @@ I'm a CS student on a mission to understand how software works from the ground u
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Uitary&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
@@ -84,7 +90,7 @@ I'm a CS student on a mission to understand how software works from the ground u
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://ivankaizerzaldivar.vercel.app/">
