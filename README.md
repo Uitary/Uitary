@@ -1,7 +1,10 @@
 <div align="center">
 
-## Ivankaizer Zaldivar 
-# <p style="font-size: 1px;">2nd Year · GitHub: [@Uitary](https://github.com/Uitary)</p>
+# Ivankaizer Zaldivar
+
+2nd Year CS Student · GitHub: [@Uitary](https://github.com/Uitary)
+
+---
 
 **Computer Science Student | Electronics | Programmer** 
 
